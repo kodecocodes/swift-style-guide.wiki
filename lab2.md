@@ -32,3 +32,7 @@ Modify the file lab2timing.cpp to get a timing of running the fibonacci function
 Given the timing, and your original guess, does the run time fit your original hypothesis?
 
 Actually yes and no, but on the screen graph seems like it is log, if we had negative numbers it club actually also be squared graph but it is not possible ) I failed to see that computation is actually logn and not n2 like in case of linear, so endeed rec way is after and I was right, its because comp complexity is log for recursive way. 
+
+Given the timing, and your original guess, does the run time fit your original hypothesis?
+
+As I explained , not really)) but it was a good try ) 
